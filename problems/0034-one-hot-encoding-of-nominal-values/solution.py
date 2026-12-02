@@ -6,8 +6,19 @@ def to_categorical(x: torch.Tensor, n_col: Optional[int] = None) -> torch.Tensor
     Perform one-hot encoding on a 1D integer tensor `x`. If `n_col` is not provided, infer it from the max value in `x`.
     """
     # Hint: You can use torch.nn.functional.one_hot
-    if n_col == None:
-     return F.one_hot(x,num_classes=max(x)+1)
-    else: return F.one_hot(x,num_classes=n_col)
+    num_classes= n_col if n_col is not None else max(x+1)
+
+    # encoding
+    encoded_values=[]
+    for val in x.tolist():
+
+        encoded_val= [0] * num_classes
+        encoded_val[val]=1
+        encoded_values.append(encoded_val)
+
+
+
+    # return
+    return torch.tensor(encoded_values, dtype= torch.float32)
 
     pass
