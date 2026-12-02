@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:20:20.931Z",
+  "generated_at": "2026-12-02T15:34:08.537Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -104,6 +104,19 @@
       "last_pushed_at": "2026-12-02T15:20:19.140Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:scores-into-chances": {
+      "kind": "intuition",
+      "id": "scores-into-chances",
+      "title": "Scores into chances",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/scores-into-chances",
+      "path": "intuition/scores-into-chances-scores-into-chances",
+      "first_solved_at": "2026-12-02T15:34:06.947Z",
+      "last_pushed_at": "2026-12-02T15:34:06.947Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
