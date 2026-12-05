@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:29:14.961Z",
+  "generated_at": "2026-12-05T21:40:56.479Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -267,6 +267,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-05T21:29:14.250Z",
       "last_pushed_at": "2026-12-05T21:29:14.250Z"
+    },
+    "intuition:stacking-straight-lines": {
+      "kind": "intuition",
+      "id": "stacking-straight-lines",
+      "title": "Stacking straight lines",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/stacking-straight-lines",
+      "path": "intuition/stacking-straight-lines-stacking-straight-lines",
+      "first_solved_at": "2026-12-05T21:40:55.817Z",
+      "last_pushed_at": "2026-12-05T21:40:55.817Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
