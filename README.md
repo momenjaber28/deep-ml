@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 8 problems · 0 labs · 4 math · 11 intuition
+**24** solved · 8 problems · 0 labs · 5 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-05 | [solution](math/0001-derivatives-and-gradients) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-05 | [solution](math/0007-vector-operations) |
+| [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-06 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-12-05 | [solution](math/0003-neural-network-derivatives) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-03 | [solution](math/0032-softmax-and-cross-entropy) |
 
