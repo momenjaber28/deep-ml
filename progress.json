@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:02:01.654Z",
+  "generated_at": "2026-12-06T22:04:12.145Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -302,6 +302,19 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-06T22:02:01.059Z",
       "last_pushed_at": "2026-12-06T22:02:01.059Z"
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-12-06T22:04:11.479Z",
+      "last_pushed_at": "2026-12-06T22:04:11.479Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
