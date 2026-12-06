@@ -11,5 +11,5 @@ def calculate_dot_product(vec1, vec2):
     """
     # Your code here
 
-    return np.dot(vec1,vec2)
+    return sum(vec1*vec2)
     pass
