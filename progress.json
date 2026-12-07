@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:07:05.061Z",
+  "generated_at": "2026-12-07T21:56:33.871Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -387,6 +387,17 @@
       "path": "math/0166-ring-all-reduce-communication-volume-and-time",
       "first_solved_at": "2026-12-07T19:07:04.608Z",
       "last_pushed_at": "2026-12-07T19:07:04.608Z"
+    },
+    "math:9": {
+      "kind": "math",
+      "id": "9",
+      "title": "Matrix Basics",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/9",
+      "path": "math/0009-matrix-basics",
+      "first_solved_at": "2026-12-07T21:56:33.467Z",
+      "last_pushed_at": "2026-12-07T21:56:33.467Z"
     }
   }
 }
