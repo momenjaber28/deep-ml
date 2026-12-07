@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 11 problems · 0 labs · 7 math · 12 intuition
+**31** solved · 11 problems · 0 labs · 8 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-06 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-06 | [solution](math/0002-multivariate-calculus) |
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-12-05 | [solution](math/0003-neural-network-derivatives) |
+| [Ring All-Reduce: Communication Volume and Time](https://www.deep-ml.com/math-problems/166) | medium | 2026-12-07 | [solution](math/0166-ring-all-reduce-communication-volume-and-time) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-03 | [solution](math/0032-softmax-and-cross-entropy) |
 
 ## Intuition
