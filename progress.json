@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:32:40.261Z",
+  "generated_at": "2026-12-09T12:03:06.106Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -420,6 +420,17 @@
       "path": "math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be",
       "first_solved_at": "2026-12-09T10:32:37.595Z",
       "last_pushed_at": "2026-12-09T10:32:37.595Z"
+    },
+    "math:63": {
+      "kind": "math",
+      "id": "63",
+      "title": "Arithmetic Intensity of Matmul vs Decode Attention",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/63",
+      "path": "math/0063-arithmetic-intensity-of-matmul-vs-decode-attention",
+      "first_solved_at": "2026-12-09T12:03:03.677Z",
+      "last_pushed_at": "2026-12-09T12:03:03.677Z"
     }
   }
 }
