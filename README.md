@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**37** solved · 11 problems · 0 labs · 14 math · 12 intuition
+**38** solved · 11 problems · 0 labs · 15 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -39,6 +39,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-12-05 | [solution](math/0003-neural-network-derivatives) |
 | [Ring All-Reduce: Communication Volume and Time](https://www.deep-ml.com/math-problems/166) | medium | 2026-12-07 | [solution](math/0166-ring-all-reduce-communication-volume-and-time) |
 | [Roofline: Time is the Max of Bytes/BW and FLOPs/Peak](https://www.deep-ml.com/math-problems/64) | medium | 2026-12-09 | [solution](math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak) |
+| [Scaling Efficiency Across N GPUs](https://www.deep-ml.com/math-problems/682) | medium | 2026-12-12 | [solution](math/0682-scaling-efficiency-across-n-gpus) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-03 | [solution](math/0032-softmax-and-cross-entropy) |
 | [The Bandwidth Floor: How Fast Can an Element-wise Kernel Be?](https://www.deep-ml.com/math-problems/332) | medium | 2026-12-09 | [solution](math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be) |
 | [Where a Training Step's Time Goes: Amdahl, Overlap, Launches and the Data Loader](https://www.deep-ml.com/math-problems/668) | medium | 2026-12-12 | [solution](math/0668-where-a-training-step-s-time-goes-amdahl-overlap-launches-and-the-data-loader) |

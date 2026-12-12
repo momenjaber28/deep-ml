@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:21:20.205Z",
+  "generated_at": "2026-12-12T12:25:56.136Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -453,6 +453,17 @@
       "path": "math/0668-where-a-training-step-s-time-goes-amdahl-overlap-launches-and-the-data-loader",
       "first_solved_at": "2026-12-12T11:21:18.522Z",
       "last_pushed_at": "2026-12-12T11:21:18.522Z"
+    },
+    "math:682": {
+      "kind": "math",
+      "id": "682",
+      "title": "Scaling Efficiency Across N GPUs",
+      "difficulty": "medium",
+      "category": "ML Compilers",
+      "url": "https://www.deep-ml.com/math-problems/682",
+      "path": "math/0682-scaling-efficiency-across-n-gpus",
+      "first_solved_at": "2026-12-12T12:25:54.601Z",
+      "last_pushed_at": "2026-12-12T12:25:54.601Z"
     }
   }
 }
