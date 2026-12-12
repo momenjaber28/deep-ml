@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:25:56.136Z",
+  "generated_at": "2026-12-12T16:56:26.830Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -464,6 +464,19 @@
       "path": "math/0682-scaling-efficiency-across-n-gpus",
       "first_solved_at": "2026-12-12T12:25:54.601Z",
       "last_pushed_at": "2026-12-12T12:25:54.601Z"
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-12-12T16:56:25.259Z",
+      "last_pushed_at": "2026-12-12T16:56:25.259Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
