@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:58:10.834Z",
+  "generated_at": "2026-12-12T11:21:20.205Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -442,6 +442,17 @@
       "path": "math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak",
       "first_solved_at": "2026-12-09T12:58:07.787Z",
       "last_pushed_at": "2026-12-09T12:58:07.787Z"
+    },
+    "math:668": {
+      "kind": "math",
+      "id": "668",
+      "title": "Where a Training Step's Time Goes: Amdahl, Overlap, Launches and the Data Loader",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/668",
+      "path": "math/0668-where-a-training-step-s-time-goes-amdahl-overlap-launches-and-the-data-loader",
+      "first_solved_at": "2026-12-12T11:21:18.522Z",
+      "last_pushed_at": "2026-12-12T11:21:18.522Z"
     }
   }
 }
