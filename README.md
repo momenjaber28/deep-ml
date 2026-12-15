@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**56** solved · 28 problems · 0 labs · 15 math · 13 intuition
+**57** solved · 28 problems · 0 labs · 15 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -67,6 +67,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-02 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-02 | [solution](intuition/grade-calculator-grade-calculator) |
+| [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-15 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-02 | [solution](intuition/how-surprising-how-surprising) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-03 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Is it the math or the memory?](https://www.deep-ml.com/intuition/math-or-memory) | easy | 2026-12-07 | [solution](intuition/math-or-memory-is-it-the-math-or-the-memory) |
