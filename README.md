@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**55** solved · 28 problems · 0 labs · 15 math · 12 intuition
+**56** solved · 28 problems · 0 labs · 15 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-03 | [solution](intuition/match-score-match-score) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-02 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-05 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
+| [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-15 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-02 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-05 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-05 | [solution](intuition/yes-or-no-yes-or-no-chances) |

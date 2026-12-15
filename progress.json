@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:58:57.329Z",
+  "generated_at": "2026-12-15T18:41:16.204Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -685,6 +685,19 @@
       "last_pushed_at": "2026-12-15T11:58:57.299Z",
       "language": "python",
       "lines": 28
+    },
+    "intuition:line-of-best-fit": {
+      "kind": "intuition",
+      "id": "line-of-best-fit",
+      "title": "Through the cloud",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/line-of-best-fit",
+      "path": "intuition/line-of-best-fit-through-the-cloud",
+      "first_solved_at": "2026-12-15T18:41:16.302Z",
+      "last_pushed_at": "2026-12-15T18:41:16.302Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
