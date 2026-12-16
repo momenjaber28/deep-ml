@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**57** solved · 28 problems · 0 labs · 15 math · 14 intuition
+**58** solved · 28 problems · 0 labs · 15 math · 15 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -65,6 +65,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-16 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-02 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-02 | [solution](intuition/grade-calculator-grade-calculator) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-15 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
