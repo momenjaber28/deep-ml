@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:46:45.297Z",
+  "generated_at": "2026-12-17T12:12:25.432Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -746,6 +746,17 @@
       "path": "math/0114-bagging-variance-reduction-and-random-forests",
       "first_solved_at": "2026-12-17T10:46:43.962Z",
       "last_pushed_at": "2026-12-17T10:46:43.962Z"
+    },
+    "math:115": {
+      "kind": "math",
+      "id": "115",
+      "title": "Boosting: Learning Slowly from Residuals",
+      "difficulty": "hard",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/115",
+      "path": "math/0115-boosting-learning-slowly-from-residuals",
+      "first_solved_at": "2026-12-17T12:12:23.841Z",
+      "last_pushed_at": "2026-12-17T12:12:23.841Z"
     }
   }
 }
