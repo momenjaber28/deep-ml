@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**59** solved · 28 problems · 0 labs · 16 math · 15 intuition
+**60** solved · 28 problems · 0 labs · 17 math · 15 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -61,6 +61,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-03 | [solution](math/0032-softmax-and-cross-entropy) |
 | [The Bandwidth Floor: How Fast Can an Element-wise Kernel Be?](https://www.deep-ml.com/math-problems/332) | medium | 2026-12-09 | [solution](math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be) |
 | [Where a Training Step's Time Goes: Amdahl, Overlap, Launches and the Data Loader](https://www.deep-ml.com/math-problems/668) | medium | 2026-12-12 | [solution](math/0668-where-a-training-step-s-time-goes-amdahl-overlap-launches-and-the-data-loader) |
+| [Bagging, Variance Reduction and Random Forests](https://www.deep-ml.com/math-problems/114) | hard | 2026-12-17 | [solution](math/0114-bagging-variance-reduction-and-random-forests) |
 
 ## Intuition
 
