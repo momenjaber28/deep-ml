@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:48:29.928Z",
+  "generated_at": "2026-12-17T08:49:26.320Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -724,6 +724,17 @@
       "last_pushed_at": "2026-12-16T13:48:29.219Z",
       "language": "python",
       "lines": 9
+    },
+    "math:40": {
+      "kind": "math",
+      "id": "40",
+      "title": "Logistic Regression as Maximum Likelihood",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/40",
+      "path": "math/0040-logistic-regression-as-maximum-likelihood",
+      "first_solved_at": "2026-12-17T08:49:24.984Z",
+      "last_pushed_at": "2026-12-17T08:49:24.984Z"
     }
   }
 }
